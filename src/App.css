@@ -1,0 +1,83 @@
+.app-container {
+  width: 100%;
+}
+
+.hero-section {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: -5%;
+  left: -5%;
+  width: 110%;
+  height: 110%;
+  background-image: url('/bg.png');
+  background-size: cover;
+  background-position: center;
+  z-index: 1; /* Place behind everything else */
+  transition: transform 0.1s ease-out; /* smooth parallax transition */
+  will-change: transform;
+}
+
+.honors-badge {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: white;
+  padding: 1rem 0.5rem;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-weight: bold;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  z-index: 20;
+}
+.honors-badge span.w {
+  font-size: 1.5rem;
+  transform: rotate(90deg);
+  margin-bottom: 2rem;
+}
+
+.content-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-1 {
+  background: linear-gradient(180deg, #d8accd 0%, #b893c8 100%);
+}
+
+.section-2 {
+  background: linear-gradient(180deg, #b893c8 0%, #7d65a3 100%);
+  color: white;
+}
+
+.section-3 {
+  background: linear-gradient(180deg, #7d65a3 0%, #3f2a71 100%);
+  color: white;
+}
+
+.section-title {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-align: center;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.section-subtitle {
+  font-size: 1.5rem;
+  max-width: 600px;
+  text-align: center;
+  opacity: 0.9;
+}

@@ -1,0 +1,15 @@
+.fish-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 50;
+  pointer-events: none; /* Crucial: clicks pass through to elements below */
+}
+
+/* Ensure the canvas itself behaves well */
+.fish-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
